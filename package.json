@@ -1,0 +1,19 @@
+{
+  "name": "backend-02-template-main",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Veritas-lab/backend-02-template-main.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Veritas-lab/backend-02-template-main/issues"
+  },
+  "homepage": "https://github.com/Veritas-lab/backend-02-template-main#readme",
+  "description": ""
+}
