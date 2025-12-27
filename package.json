@@ -15,5 +15,8 @@
     "url": "https://github.com/Veritas-lab/backend-02-template-main/issues"
   },
   "homepage": "https://github.com/Veritas-lab/backend-02-template-main#readme",
-  "description": ""
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
