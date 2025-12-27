@@ -1,8 +1,10 @@
 {
   "name": "backend-02-template-main",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "src/index.js",
   "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -15,5 +17,8 @@
     "url": "https://github.com/Veritas-lab/backend-02-template-main/issues"
   },
   "homepage": "https://github.com/Veritas-lab/backend-02-template-main#readme",
-  "description": ""
+  "description": "",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
